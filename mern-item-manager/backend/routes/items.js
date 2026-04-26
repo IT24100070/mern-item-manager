@@ -17,7 +17,7 @@ router.post('/', async (req, res) => {
   const item = new Item({
     name: req.body.name,
     description: req.body.description,
-     price: req.body.price
+    price: req.body.price
   });
   try {
     const newItem = await item.save();

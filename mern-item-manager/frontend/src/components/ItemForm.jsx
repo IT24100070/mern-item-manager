@@ -4,6 +4,7 @@ import { createItem } from '../api';
 export default function ItemForm({ onItemAdded }) {
   const [name, setName] = useState('');
   const [description, setDescription] = useState('');
+  const [price, setPrice] = useState('');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -38,12 +39,12 @@ export default function ItemForm({ onItemAdded }) {
       </div>
       <div>
         <input
-  type="number"
-  placeholder="Price"
-  value={price}
-  onChange={(e) => setPrice(e.target.value)}
-  required
-/>
+          type="number"
+          placeholder="Price"
+          value={price}
+          onChange={(e) => setPrice(e.target.value)}
+          required
+        />
       </div>
       <button type="submit">Add Item</button>
     </form>

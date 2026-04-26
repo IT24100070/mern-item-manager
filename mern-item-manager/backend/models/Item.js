@@ -12,9 +12,9 @@ const ItemSchema = new mongoose.Schema({
     trim: true
   },
   price: {
-  type: Number,
-  required: true
-}
+    type: Number,
+    required: true
+  }
 }, { timestamps: true });
 
 module.exports = mongoose.model('Item', ItemSchema);
